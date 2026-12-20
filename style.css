@@ -207,3 +207,24 @@ section{padding:2.6rem 0}
 .ep-list a.ep-watch{font-weight:800}
 .ep-soon .ep-badge{left:auto;right:.6rem}
 .series .ep-row + p{margin-top:1.4rem}
+
+/* Joy's First Christmas: homepage feature, video embed, wide featured card */
+.xmas-feature{padding:0 0 2.2rem}
+.xmas-panel{display:grid;gap:1.2rem;align-items:center;background:linear-gradient(180deg,#e9f1fb 0,var(--card) 65%);border:3px solid var(--honey-soft);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.xmas-panel picture{display:block}
+.xmas-art{display:block;position:relative;border-radius:var(--radius)}
+.xmas-copy .kicker{background:var(--honey);color:#3b2412}
+.xmas-copy h2{font-size:clamp(1.7rem,6vw,2.5rem)}
+.xmas-copy .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.video-embed{position:relative;width:100%;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:5px solid #fff;box-shadow:var(--shadow);background:#10203a}
+.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.card-wide{grid-column:1/-1;border:3px solid var(--honey-soft)}
+.card-wide .tag{margin-right:.4rem}
+.xmas-card{display:grid;gap:1.1rem;align-items:start;margin-top:.3rem}
+.xmas-card p{margin-bottom:.8rem}
+.xmas-songs{font-size:.98rem;color:var(--brown-soft);font-weight:700}
+@media (min-width:700px){.xmas-panel{padding:1.4rem}}
+@media (min-width:860px){
+  .xmas-panel{grid-template-columns:1.15fr 1fr;gap:2rem;padding:1.6rem}
+  .xmas-card{grid-template-columns:1.15fr 1fr;gap:1.6rem}
+}
